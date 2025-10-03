@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja VIP - Cidade Santa RP</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #1b1b1b;
+        color: #fff;
+    }
+    header {
+        background-color: #111;
+        padding: 20px;
+        text-align: center;
+        font-size: 2em;
+        color: #ffcc00;
+    }
+    .categoria {
+        margin: 30px;
+    }
+    .categoria h2 {
+        border-bottom: 2px solid #ffcc00;
+        padding-bottom: 10px;
+        color: #ffcc00;
+    }
+    .vip-lista {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .vip-item {
+        background-color: #222;
+        padding: 20px;
+        border-radius: 10px;
+        width: 220px;
+        text-align: center;
+        transition: transform 0.2s;
+    }
+    .vip-item:hover {
+        transform: scale(1.05);
+    }
+    .vip-item h3 {
+        margin: 10px 0;
+        color: #ffcc00;
+    }
+    .vip-item p {
+        font-size: 0.9em;
+        margin: 5px 0;
+    }
+    .vip-item button {
+        margin-top: 10px;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        background-color: #ffcc00;
+        color: #000;
+        cursor: pointer;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<header>Loja VIP - Cidade Santa Rp</header>
+
+<div class="categoria">
+    <h2>VIPs</h2>
+    <div class="vip-lista">
+        <!-- VIP Ouro -->
+        <div class="vip-item">
+            <h3>VIP Ouro</h3>
+            <p>Preço: R$20,00</p>
+            <p>Benefícios:</p>
+            <ul>
+                <li>Acesso exclusivo ao VIP chat</li>
+                <li>Skin especial de veículo</li>
+                <li>Rank VIP no servidor</li>
+            </ul>
+            <button>Comprar</button>
+        </div>
+
+        <!-- VIP Diamante -->
+        <div class="vip-item">
+            <h3>VIP Diamante</h3>
+            <p>Preço: R$50,00</p>
+            <p>Benefícios:</p>
+            <ul>
+                <li>Todos os benefícios do Ouro</li>
+                <li>Veículos exclusivos</li>
+                <li>Mais slots de inventário</li>
+            </ul>
+            <button>Comprar</button>
+        </div>
+
+        <!-- VIP Elite -->
+        <div class="vip-item">
+            <h3>VIP Elite</h3>
+            <p>Preço: R$100,00</p>
+            <p>Benefícios:</p>
+            <ul>
+                <li>Todos os benefícios do Diamante</li>
+                <li>Perks exclusivos do servidor</li>
+                <li>Acesso VIP total</li>
+            </ul>
+            <button>Comprar</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
